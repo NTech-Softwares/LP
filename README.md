@@ -92,7 +92,7 @@ O resultado é uma interface profissional, elegante e altamente responsiva, demo
 ## 🌐 Acesso ao Projeto
 
 Acesse o site online:  
-🔗 [https://ntech-soft.netlify.app](https://ntech-soft.netlify.app)
+🔗 [NTech Landing Page](https://ntech-softwares.github.io/LP/)
 
 ---
 
@@ -101,5 +101,5 @@ Acesse o site online:
 **Mateus Silva** 
 💼 Full-Stack Developer • Especialista em Landing Pages e Interfaces Web  
 📩 Contato: [mateusoliveiranf@gmail.com]  
-🌐 [https://ntech-soft.netlify.app](https://ntech-soft.netlify.app)
+🌐 [NTech Softwares](https://ntech-softwares.github.io/LP/)
 
